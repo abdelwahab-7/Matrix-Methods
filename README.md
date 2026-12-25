@@ -160,5 +160,3 @@ The examples below are **actual terminal ASCII renderings** of MNIST test images
 - Stable Softmax and cross-entropy via subtracting the maximum logit.
 - Per-example gradient accumulation for minibatch SGD; **vectorized backpropagation** is a future performance improvement.
 - Test images remain separate from training images.
-
-**Next step:** optimize minibatch computations and benchmark the C++ implementation against vectorized CPU/GPU frameworks.
